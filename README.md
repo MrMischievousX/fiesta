@@ -13,7 +13,7 @@ A production-quality AI chat application for React Native — featuring real-tim
 
 ## Demo
 
-<video src="https://github.com/user-attachments/assets/1468292a-115e-454a-a1e2-db902c4d90a2" controls width="220"></video> 
+<video src="https://github.com/user-attachments/assets/47edabdf-0eab-463c-b8c8-a3593327f096" controls width="220"></video> 
 
 ---
 
